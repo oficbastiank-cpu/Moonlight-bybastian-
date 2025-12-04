@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "clients": "Clients",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Grow Your Digital Creative Agency",
+    "subtitle": "Creative digital solutions to take your business to the next level",
+    "viewServices": "View Services",
+    "contactUs": "Contact Us"
+  },
+  "about": {
+    "title": "About Moonlight",
+    "description": "We are a digital creative agency dedicated to helping your business grow with innovative solutions and captivating designs.",
+    "designedBy": "Designed & Developed by @bastian7k8",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Complete solutions for your digital needs",
+    "webDesign": {
+      "title": "Web Design",
+      "description": "Modern and responsive website design that attracts"
+    },
+    "appDevelopment": {
+      "title": "App Development",
+      "description": "Powerful mobile and web application development"
+    },
+    "uiux": {
+      "title": "UI/UX Designer",
+      "description": "Intuitive interface design and optimal user experience"
+    },
+    "contentWriting": {
+      "title": "Content Writing",
+      "description": "High-quality content to increase engagement"
+    },
+    "seo": {
+      "title": "SEO",
+      "description": "Search engine optimization for maximum visibility"
+    },
+    "digitalMarketing": {
+      "title": "Digital Marketing",
+      "description": "Effective and measurable digital marketing strategies"
+    },
+    "branding": {
+      "title": "Branding",
+      "description": "Strong and consistent brand identity development"
+    },
+    "maintenance": {
+      "title": "Website Maintenance",
+      "description": "Website maintenance for optimal performance"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Our best work",
+    "viewProject": "View Project"
+  },
+  "clients": {
+    "title": "Our Clients",
+    "subtitle": "Joining trusted companies",
+    "testimonials": [
+      {
+        "name": "Ahmad Rizki",
+        "company": "Tech Startup",
+        "text": "Very professional service and satisfying results."
+      },
+      {
+        "name": "Sarah Putri",
+        "company": "E-commerce Store",
+        "text": "Creative team and always provides the best solutions."
+      },
+      {
+        "name": "Budi Santoso",
+        "company": "Restaurant Chain",
+        "text": "Our new website significantly increased sales."
+      },
+      {
+        "name": "Maya Anggraini",
+        "company": "Fashion Brand",
+        "text": "Elegant design that fits our brand perfectly."
+      }
+    ]
+  },
+  "stats": {
+    "clients": "Satisfied Clients",
+    "projects": "Completed Projects",
+    "experience": "Years Experience",
+    "response": "Fast Response (ms)"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Packages that suit your needs",
+    "basic": {
+      "name": "Basic",
+      "price": "$60",
+      "features": [
+        "Basic Web Design",
+        "1 Revision",
+        "1 Month Support",
+        "Responsive Design"
+      ],
+      "order": "Order Now"
+    },
+    "standard": {
+      "name": "Standard",
+      "price": "$80",
+      "features": [
+        "Premium Web Design",
+        "3 Revisions",
+        "3 Months Support",
+        "Basic SEO",
+        "Responsive Design"
+      ],
+      "order": "Order Now"
+    },
+    "premium": {
+      "name": "Premium",
+      "price": "$100",
+      "features": [
+        "Web Design + Development",
+        "Unlimited Revisions",
+        "1 Year Support",
+        "Premium SEO",
+        "Maintenance",
+        "Responsive Design"
+      ],
+      "order": "Order Now"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Let's discuss your project",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "footer": {
+    "description": "Digital creative agency for innovative solutions",
+    "social": "Follow Us",
+    "copyright": "Copyright © {{year}} Moonlight. All rights reserved."
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "portfolio": "Portfolio",
+    "clients": "Klien",
+    "pricing": "Harga",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "title": "Grow Your Digital Creative Agency",
+    "subtitle": "Solusi digital kreatif untuk mengembangkan bisnis Anda ke level berikutnya",
+    "viewServices": "Lihat Layanan",
+    "contactUs": "Hubungi Kami"
+  },
+  "about": {
+    "title": "Tentang Moonlight",
+    "description": "Kami adalah agen kreatif digital yang berdedikasi untuk membantu bisnis Anda berkembang dengan solusi inovatif dan desain yang menawan.",
+    "designedBy": "Dirancang & Dikembangkan oleh @bastian7k8",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "subtitle": "Solusi lengkap untuk kebutuhan digital Anda",
+    "webDesign": {
+      "title": "Web Design",
+      "description": "Desain website modern dan responsif yang menarik"
+    },
+    "appDevelopment": {
+      "title": "App Development",
+      "description": "Pengembangan aplikasi mobile dan web yang powerful"
+    },
+    "uiux": {
+      "title": "UI/UX Designer",
+      "description": "Desain antarmuka yang intuitif dan pengalaman pengguna yang optimal"
+    },
+    "contentWriting": {
+      "title": "Content Writing",
+      "description": "Konten berkualitas tinggi untuk meningkatkan engagement"
+    },
+    "seo": {
+      "title": "SEO",
+      "description": "Optimasi mesin pencari untuk visibility maksimal"
+    },
+    "digitalMarketing": {
+      "title": "Digital Marketing",
+      "description": "Strategi pemasaran digital yang efektif dan terukur"
+    },
+    "branding": {
+      "title": "Branding",
+      "description": "Pembangunan identitas brand yang kuat dan konsisten"
+    },
+    "maintenance": {
+      "title": "Website Maintenance",
+      "description": "Perawatan website untuk performa optimal"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Karya terbaik kami",
+    "viewProject": "Lihat Proyek"
+  },
+  "clients": {
+    "title": "Klien Kami",
+    "subtitle": "Bergabung dengan perusahaan terpercaya",
+    "testimonials": [
+      {
+        "name": "Ahmad Rizki",
+        "company": "Tech Startup",
+        "text": "Layanan yang sangat profesional dan hasil yang memuaskan."
+      },
+      {
+        "name": "Sarah Putri",
+        "company": "E-commerce Store",
+        "text": "Tim yang kreatif dan selalu memberikan solusi terbaik."
+      },
+      {
+        "name": "Budi Santoso",
+        "company": "Restaurant Chain",
+        "text": "Website baru kami meningkatkan penjualan secara signifikan."
+      },
+      {
+        "name": "Maya Anggraini",
+        "company": "Fashion Brand",
+        "text": "Desain yang elegan dan sesuai dengan brand kami."
+      }
+    ]
+  },
+  "stats": {
+    "clients": "Klien Puas",
+    "projects": "Proyek Selesai",
+    "experience": "Tahun Pengalaman",
+    "response": "Respon Cepat (ms)"
+  },
+  "pricing": {
+    "title": "Harga",
+    "subtitle": "Paket yang sesuai untuk kebutuhan Anda",
+    "basic": {
+      "name": "Basic",
+      "price": "$60",
+      "features": [
+        "Web Design Basic",
+        "1 Revisi",
+        "Support 1 Bulan",
+        "Responsive Design"
+      ],
+      "order": "Pesan Sekarang"
+    },
+    "standard": {
+      "name": "Standard",
+      "price": "$80",
+      "features": [
+        "Web Design Premium",
+        "3 Revisi",
+        "Support 3 Bulan",
+        "SEO Basic",
+        "Responsive Design"
+      ],
+      "order": "Pesan Sekarang"
+    },
+    "premium": {
+      "name": "Premium",
+      "price": "$100",
+      "features": [
+        "Web Design + Development",
+        "Unlimited Revisi",
+        "Support 1 Tahun",
+        "SEO Premium",
+        "Maintenance",
+        "Responsive Design"
+      ],
+      "order": "Pesan Sekarang"
+    }
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Mari diskusikan proyek Anda",
+    "name": "Nama",
+    "email": "Email",
+    "subject": "Subjek",
+    "message": "Pesan",
+    "send": "Kirim Pesan"
+  },
+  "footer": {
+    "description": "Agen kreatif digital untuk solusi inovatif",
+    "social": "Ikuti Kami",
+    "copyright": "Hak Cipta © {{year}} Moonlight. Semua hak dilindungi."
+  }
+}
